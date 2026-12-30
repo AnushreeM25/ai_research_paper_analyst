@@ -1,0 +1,19 @@
+{
+    "title": "SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis",
+    "year": "2026",
+    "methodology": "The authors propose the Spiking Multi-Compartment Fusion (SMCF) module, which routes linguistic, acoustic, and visual streams into segregated apical, basal, and somatic compartments. This enables modality-specific sub-threshold dynamics, independent normalization, and a continuous GRU recurrent state that bypasses binary spike quantization. The authors propose the Spiking Multi-Compartment Fusion (SMCF) neuromorphic fusion module within a hybrid spiking-dense framework. This routes text, audio, and vision into dedicated apical, basal, and somatic pathways to enforce physical pathway isolation prior to spike generation. To handle unaligned multimodal streams, they introduce TA-Align (a shared-query temporal alignment module with text-anchored step importance weighting), modality-specific SpikformerBlocks combining depthwise temporal convolutions with linear spiking self-attention, and a lightweight continuous GRU recurrent state coupled to the apical pathway. The authors propose the SMCF (Spiking Multi-Compartment Fusion) framework, which utilizes modality-specific SpikformerBlocks to encode linguistic, acoustic, and visual sequences using multi-valued spiking activations. Then, TA-Align maps heterogeneous sequences onto T unified spike steps and estimates step-wise importance weights. SMCF performs compartment-segregated spiking fusion with continuous GRU recurrence before sentiment regression. The authors adopt a hybrid spiking-dense architecture organized into four sequential stages: (1) Modality-Specific Spiking Encoding, where pre-extracted features are projected and encoded using modality-specific SpikformerBlocks combining SepConv1D, linear spiking self-attention (LSA), and a spiking feed-forward network (SFFN) with integer-valued spike activations; (2) Cross-Modal Temporal Alignment (TA-Align), which compresses heterogeneous sequences onto T unified spike steps via shared-query cross-attention and text-anchored temporal importance weights; (3) Spiking Multi-Compartment Fusion (SMCF), routing aligned streams into segregated apical, basal, and somatic pathways modulated by importance weights and integrated alongside a continuous GRU recurrent state; and (4) Regression Readout and Joint Optimization, utilizing an MLP regression head, uncertainty-aware loss, cross-modal contrastive alignment, and compartment-balance regularizers.",
+    "datasets": [
+        "CMU-MOSI",
+        "CMU-MOSEI",
+        "CH-SIMS",
+        "IEMOCAP",
+        "MELD",
+        "MOSEI"
+    ],
+    "results": "SMCF achieves state-of-the-art fine-grained classification accuracy of 50.45% Acc-7 on CMU-MOSI and 49.55% Acc-5 on CH-SIMS (with 5-seed averages of 49.48 ± 0.88% and 47.48 ± 1.07%), alongside competitive continuous regression performance, while requiring only 0.39 mJ in prediction-backend theoretical compute energy (1.15 mJ including memory access).",
+    "limitations": [
+        "The current architecture remains a hybrid spiking-dense system relying on pretrained BERT encoders and dense alignment/GRU operations.",
+        "Future work will explore fully event-driven front-end encoders and deployment on neuromorphic hardware."
+    ],
+    "pdf_filename": "2612.08880v1.pdf"
+}

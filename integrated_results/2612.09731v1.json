@@ -1,0 +1,12 @@
+{
+    "title": "Interactive Evidence Resolution for Multimodal Sentiment Analysis",
+    "year": "2026",
+    "methodology": "Not mentioned",
+    "datasets": [],
+    "results": "Experiments on CMU-MOSI, CMU-MOSEI, and CH-SIMS benchmarks show that IERA outperforms strong fusion, state-space, and expert-routing baselines. On CMU-MOSI and CMU-MOSEI, IERA improves Acc-2 and F1 by 0.59 and 0.75 percentage points on average over the strongest reported baselines, while reducing MAE by 6.5% on CMU-MOSI and 4.4% on CMU-MOSEI.",
+    "limitations": [
+        "The interpretation that competitive routing may down-weight the textual anchor while keeping text always active assigns the router a narrower task remains a hypothesis rather than a directly verified mechanism.",
+        "The comparison measures prediction performance rather than internal routing weights, so this interpretation remains a hypothesis rather than a directly verified mechanism."
+    ],
+    "pdf_filename": "2612.09731v1.pdf"
+}

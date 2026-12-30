@@ -1,0 +1,6 @@
+pymupdf
+pandas
+streamlit
+google-genai
+python-dotenv
+reportlab
